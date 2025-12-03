@@ -1,0 +1,5 @@
+{
+  "name": "E&C Calculator ",
+  "description": "A comprehensive solar panel system sizing calculator with Arabic interface, utilizing Gemini AI for location-based sun hour data and system recommendations.",
+  "requestFramePermissions": []
+}
